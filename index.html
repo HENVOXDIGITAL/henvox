@@ -146,6 +146,52 @@
             }
         }
     </style>
+    .portfolio {
+    background: #ffffff;
+}
+
+.portfolio-card {
+    margin-top: 40px;
+    border: 1px solid #e5e5e5;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.portfolio-card h3 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.portfolio-card p {
+    color: #666;
+    line-height: 1.8;
+    max-width: 550px;
+}
+
+.portfolio-tag {
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.portfolio-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #111;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 2px solid #111;
+    padding-bottom: 5px;
+}
+
+.portfolio-link:hover {
+    color: #777;
+}
 </head>
 <body>
 
@@ -213,6 +259,31 @@
     </section>
 
     <section class="contact" id="contact">
+        <section class="portfolio" id="portfolio">
+    <h2 class="section-title">Selected Work.</h2>
+    <p>Creative digital experiences built for modern brands.</p>
+
+    <div class="portfolio-card">
+        <div>
+            <div class="portfolio-tag">WEBSITE DEVELOPMENT · MUSIC & ENTERTAINMENT</div>
+
+            <h3>NOXARA</h3>
+
+            <p>
+                An underground music community built around independent
+                artists, electronic music and unforgettable events.
+                A futuristic digital experience with artist profiles,
+                event listings and online registration.
+            </p>
+
+            <a class="portfolio-link"
+               href="https://noxaraofficial.github.io/NOXARA/"
+               target="_blank">
+                EXPLORE PROJECT →
+            </a>
+        </div>
+    </div>
+</section>
         <h2 class="section-title">Let's Build Something.</h2>
         <p>Have a project in mind? Let's talk.</p>
         <a href="mailto:henvox.digital@gmail.com" class="button">
